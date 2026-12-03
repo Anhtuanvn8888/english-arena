@@ -1,0 +1,4682 @@
+[
+  {
+    "en": "apple",
+    "vi": "quả táo",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 1,
+    "ipa": "ˈæpəl"
+  },
+  {
+    "en": "banana",
+    "vi": "quả chuối",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 2,
+    "ipa": "bɐnˈænə"
+  },
+  {
+    "en": "orange",
+    "vi": "quả cam",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 3,
+    "ipa": "ˈɔːɹɪndʒ"
+  },
+  {
+    "en": "bread",
+    "vi": "bánh mì",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 4,
+    "ipa": "bɹˈɛd"
+  },
+  {
+    "en": "rice",
+    "vi": "cơm",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 5,
+    "ipa": "ɹˈaɪs"
+  },
+  {
+    "en": "milk",
+    "vi": "sữa",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 6,
+    "ipa": "mˈɪlk"
+  },
+  {
+    "en": "water",
+    "vi": "nước",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 7,
+    "ipa": "wˈɔːɾɚ"
+  },
+  {
+    "en": "fish",
+    "vi": "cá",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 8,
+    "ipa": "fˈɪʃ"
+  },
+  {
+    "en": "chicken",
+    "vi": "gà",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 9,
+    "ipa": "tʃˈɪkɪn"
+  },
+  {
+    "en": "egg",
+    "vi": "trứng",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 10,
+    "ipa": "ˈɛɡ"
+  },
+  {
+    "en": "cat",
+    "vi": "mèo",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 11,
+    "ipa": "kˈæt"
+  },
+  {
+    "en": "dog",
+    "vi": "chó",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 12,
+    "ipa": "dˈɑːɡ"
+  },
+  {
+    "en": "bird",
+    "vi": "chim",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 13,
+    "ipa": "bˈɜːd"
+  },
+  {
+    "en": "rabbit",
+    "vi": "thỏ",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 14,
+    "ipa": "ɹˈæbɪt"
+  },
+  {
+    "en": "horse",
+    "vi": "ngựa",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 15,
+    "ipa": "hˈɔːɹs"
+  },
+  {
+    "en": "elephant",
+    "vi": "voi",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 16,
+    "ipa": "ˈɛlɪfənt"
+  },
+  {
+    "en": "lion",
+    "vi": "sư tử",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 17,
+    "ipa": "lˈaɪən"
+  },
+  {
+    "en": "tiger",
+    "vi": "hổ",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 18,
+    "ipa": "tˈaɪɡɚ"
+  },
+  {
+    "en": "monkey",
+    "vi": "khỉ",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 19,
+    "ipa": "mˈʌnki"
+  },
+  {
+    "en": "duck",
+    "vi": "vịt",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 20,
+    "ipa": "dˈʌk"
+  },
+  {
+    "en": "book",
+    "vi": "sách",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 21,
+    "ipa": "bˈʊk"
+  },
+  {
+    "en": "pen",
+    "vi": "bút mực",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 22,
+    "ipa": "pˈɛn"
+  },
+  {
+    "en": "pencil",
+    "vi": "bút chì",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 23,
+    "ipa": "pˈɛnsəl"
+  },
+  {
+    "en": "chair",
+    "vi": "ghế",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 24,
+    "ipa": "tʃˈɛɹ"
+  },
+  {
+    "en": "table",
+    "vi": "bàn",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 25,
+    "ipa": "tˈeɪbəl"
+  },
+  {
+    "en": "door",
+    "vi": "cửa ra vào",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 26,
+    "ipa": "dˈoːɹ"
+  },
+  {
+    "en": "window",
+    "vi": "cửa sổ",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 27,
+    "ipa": "wˈɪndoʊ"
+  },
+  {
+    "en": "school",
+    "vi": "trường học",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 28,
+    "ipa": "skˈuːl"
+  },
+  {
+    "en": "teacher",
+    "vi": "giáo viên",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 29,
+    "ipa": "tˈiːtʃɚ"
+  },
+  {
+    "en": "student",
+    "vi": "học sinh",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 30,
+    "ipa": "stˈuːdənt"
+  },
+  {
+    "en": "mother",
+    "vi": "mẹ",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 31,
+    "ipa": "mˈʌðɚ"
+  },
+  {
+    "en": "father",
+    "vi": "bố",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 32,
+    "ipa": "fˈɑːðɚ"
+  },
+  {
+    "en": "sister",
+    "vi": "chị hoặc em gái",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 33,
+    "ipa": "sˈɪstɚ"
+  },
+  {
+    "en": "brother",
+    "vi": "anh hoặc em trai",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 34,
+    "ipa": "bɹˈʌðɚ"
+  },
+  {
+    "en": "friend",
+    "vi": "bạn bè",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 35,
+    "ipa": "fɹˈɛnd"
+  },
+  {
+    "en": "house",
+    "vi": "ngôi nhà",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 36,
+    "ipa": "hˈaʊs"
+  },
+  {
+    "en": "garden",
+    "vi": "khu vườn",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 37,
+    "ipa": "ɡˈɑːɹdən"
+  },
+  {
+    "en": "sun",
+    "vi": "mặt trời",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 38,
+    "ipa": "sˈʌn"
+  },
+  {
+    "en": "moon",
+    "vi": "mặt trăng",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 39,
+    "ipa": "mˈuːn"
+  },
+  {
+    "en": "star",
+    "vi": "ngôi sao",
+    "category": "Cơ bản",
+    "pos": "",
+    "id": 40,
+    "ipa": "stˈɑːɹ"
+  },
+  {
+    "en": "always",
+    "vi": "luôn luôn",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 41,
+    "ipa": "ˈɔːlweɪz"
+  },
+  {
+    "en": "never",
+    "vi": "không bao giờ",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 42,
+    "ipa": "nˈɛvɚ"
+  },
+  {
+    "en": "often",
+    "vi": "thường xuyên",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 43,
+    "ipa": "ˈɔfən"
+  },
+  {
+    "en": "sometimes",
+    "vi": "đôi khi",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 44,
+    "ipa": "sˈʌmtaɪmz"
+  },
+  {
+    "en": "usually",
+    "vi": "thường thường",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 45,
+    "ipa": "jˈuːʒuːəli"
+  },
+  {
+    "en": "weekday",
+    "vi": "ngày trong tuần",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 46,
+    "ipa": "wˈiːkdeɪ"
+  },
+  {
+    "en": "weekend",
+    "vi": "cuối tuần",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 47,
+    "ipa": "wˈiːkɛnd"
+  },
+  {
+    "en": "homework",
+    "vi": "bài tập về nhà",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 48,
+    "ipa": "hˈoʊmwɜːk"
+  },
+  {
+    "en": "breakfast",
+    "vi": "bữa sáng",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 49,
+    "ipa": "bɹˈɛkfəst"
+  },
+  {
+    "en": "lunch",
+    "vi": "bữa trưa",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 50,
+    "ipa": "lˈʌntʃ"
+  },
+  {
+    "en": "dinner",
+    "vi": "bữa tối",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 51,
+    "ipa": "dˈɪnɚ"
+  },
+  {
+    "en": "morning",
+    "vi": "buổi sáng",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 52,
+    "ipa": "mˈɔːɹnɪŋ"
+  },
+  {
+    "en": "evening",
+    "vi": "buổi tối",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 53,
+    "ipa": "ˈiːvnɪŋ"
+  },
+  {
+    "en": "yesterday",
+    "vi": "hôm qua",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 54,
+    "ipa": "jˈɛstɚdˌeɪ"
+  },
+  {
+    "en": "tomorrow",
+    "vi": "ngày mai",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 55,
+    "ipa": "təmˈɔːɹoʊ"
+  },
+  {
+    "en": "clean",
+    "vi": "sạch sẽ",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 56,
+    "ipa": "klˈiːn"
+  },
+  {
+    "en": "dirty",
+    "vi": "bẩn",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 57,
+    "ipa": "dˈɜːɾi"
+  },
+  {
+    "en": "hungry",
+    "vi": "đói",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 58,
+    "ipa": "hˈʌŋɡɹi"
+  },
+  {
+    "en": "thirsty",
+    "vi": "khát",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 59,
+    "ipa": "θˈɜːsti"
+  },
+  {
+    "en": "tired",
+    "vi": "mệt mỏi",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 60,
+    "ipa": "tˈaɪɚd"
+  },
+  {
+    "en": "happy",
+    "vi": "vui vẻ",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 61,
+    "ipa": "hˈæpi"
+  },
+  {
+    "en": "sad",
+    "vi": "buồn",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 62,
+    "ipa": "sˈæd"
+  },
+  {
+    "en": "angry",
+    "vi": "tức giận",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 63,
+    "ipa": "ˈæŋɡɹi"
+  },
+  {
+    "en": "quiet",
+    "vi": "yên tĩnh",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 64,
+    "ipa": "kwˈaɪət"
+  },
+  {
+    "en": "noisy",
+    "vi": "ồn ào",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 65,
+    "ipa": "nˈɔɪzi"
+  },
+  {
+    "en": "market",
+    "vi": "chợ",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 66,
+    "ipa": "mˈɑːɹkɪt"
+  },
+  {
+    "en": "hospital",
+    "vi": "bệnh viện",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 67,
+    "ipa": "hˈɑːspɪɾəl"
+  },
+  {
+    "en": "library",
+    "vi": "thư viện",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 68,
+    "ipa": "lˈaɪbɹɛɹi"
+  },
+  {
+    "en": "station",
+    "vi": "nhà ga",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 69,
+    "ipa": "stˈeɪʃən"
+  },
+  {
+    "en": "airport",
+    "vi": "sân bay",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 70,
+    "ipa": "ˈɛɹpoːɹt"
+  },
+  {
+    "en": "bridge",
+    "vi": "cây cầu",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 71,
+    "ipa": "bɹˈɪdʒ"
+  },
+  {
+    "en": "street",
+    "vi": "đường phố",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 72,
+    "ipa": "stɹˈiːt"
+  },
+  {
+    "en": "village",
+    "vi": "ngôi làng",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 73,
+    "ipa": "vˈɪlɪdʒ"
+  },
+  {
+    "en": "city",
+    "vi": "thành phố",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 74,
+    "ipa": "sˈɪɾi"
+  },
+  {
+    "en": "travel",
+    "vi": "du lịch",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 75,
+    "ipa": "tɹˈævəl"
+  },
+  {
+    "en": "cook",
+    "vi": "nấu ăn",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 76,
+    "ipa": "kˈʊk"
+  },
+  {
+    "en": "swim",
+    "vi": "bơi",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 77,
+    "ipa": "swˈɪm"
+  },
+  {
+    "en": "sleep",
+    "vi": "ngủ",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 78,
+    "ipa": "slˈiːp"
+  },
+  {
+    "en": "wake up",
+    "vi": "thức dậy",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 79,
+    "ipa": "wˈeɪk ˈʌp"
+  },
+  {
+    "en": "exercise",
+    "vi": "tập thể dục",
+    "category": "Đời sống",
+    "pos": "",
+    "id": 80,
+    "ipa": "ˈɛksɚsˌaɪz"
+  },
+  {
+    "en": "achieve",
+    "vi": "đạt được",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 81,
+    "ipa": "ɐtʃˈiːv"
+  },
+  {
+    "en": "improve",
+    "vi": "cải thiện",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 82,
+    "ipa": "ɪmpɹˈuːv"
+  },
+  {
+    "en": "challenge",
+    "vi": "thử thách",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 83,
+    "ipa": "tʃˈælɪndʒ"
+  },
+  {
+    "en": "knowledge",
+    "vi": "kiến thức",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 84,
+    "ipa": "nˈɑːlɪdʒ"
+  },
+  {
+    "en": "opportunity",
+    "vi": "cơ hội",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 85,
+    "ipa": "ɑːpɚtˈuːnɪɾi"
+  },
+  {
+    "en": "responsibility",
+    "vi": "trách nhiệm",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 86,
+    "ipa": "ɹɪspˌɑːnsəbˈɪlɪɾi"
+  },
+  {
+    "en": "confidence",
+    "vi": "sự tự tin",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 87,
+    "ipa": "kˈɑːnfɪdəns"
+  },
+  {
+    "en": "creative",
+    "vi": "sáng tạo",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 88,
+    "ipa": "kɹiːˈeɪɾɪv"
+  },
+  {
+    "en": "curious",
+    "vi": "tò mò",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 89,
+    "ipa": "kjˈʊɹɪəs"
+  },
+  {
+    "en": "patient",
+    "vi": "kiên nhẫn",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 90,
+    "ipa": "pˈeɪʃənt"
+  },
+  {
+    "en": "honest",
+    "vi": "trung thực",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 91,
+    "ipa": "ˈɑːnɪst"
+  },
+  {
+    "en": "generous",
+    "vi": "hào phóng",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 92,
+    "ipa": "dʒˈɛnɚɹəs"
+  },
+  {
+    "en": "reliable",
+    "vi": "đáng tin cậy",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 93,
+    "ipa": "ɹɪlˈaɪəbəl"
+  },
+  {
+    "en": "independent",
+    "vi": "độc lập",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 94,
+    "ipa": "ˌɪndɪpˈɛndənt"
+  },
+  {
+    "en": "decision",
+    "vi": "quyết định",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 95,
+    "ipa": "dᵻsˈɪʒən"
+  },
+  {
+    "en": "solution",
+    "vi": "giải pháp",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 96,
+    "ipa": "səlˈuːʃən"
+  },
+  {
+    "en": "experience",
+    "vi": "kinh nghiệm",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 97,
+    "ipa": "ɛkspˈiəɹɪəns"
+  },
+  {
+    "en": "education",
+    "vi": "giáo dục",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 98,
+    "ipa": "ˌɛdʒuːkˈeɪʃən"
+  },
+  {
+    "en": "environment",
+    "vi": "môi trường",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 99,
+    "ipa": "ɛnvˈaɪɹənmənt"
+  },
+  {
+    "en": "pollution",
+    "vi": "ô nhiễm",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 100,
+    "ipa": "pəlˈuːʃən"
+  },
+  {
+    "en": "resource",
+    "vi": "tài nguyên",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 101,
+    "ipa": "ɹɪsˈoːɹs"
+  },
+  {
+    "en": "energy",
+    "vi": "năng lượng",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 102,
+    "ipa": "ˈɛnɚdʒi"
+  },
+  {
+    "en": "recycle",
+    "vi": "tái chế",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 103,
+    "ipa": "ɹɪsˈaɪkəl"
+  },
+  {
+    "en": "protect",
+    "vi": "bảo vệ",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 104,
+    "ipa": "pɹətˈɛkt"
+  },
+  {
+    "en": "prevent",
+    "vi": "ngăn chặn",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 105,
+    "ipa": "pɹɪvˈɛnt"
+  },
+  {
+    "en": "encourage",
+    "vi": "khuyến khích",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 106,
+    "ipa": "ɛnkˈɜːɹɪdʒ"
+  },
+  {
+    "en": "consider",
+    "vi": "cân nhắc",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 107,
+    "ipa": "kənsˈɪdɚ"
+  },
+  {
+    "en": "compare",
+    "vi": "so sánh",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 108,
+    "ipa": "kəmpˈɛɹ"
+  },
+  {
+    "en": "describe",
+    "vi": "miêu tả",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 109,
+    "ipa": "dɪskɹˈaɪb"
+  },
+  {
+    "en": "explain",
+    "vi": "giải thích",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 110,
+    "ipa": "ɛksplˈeɪn"
+  },
+  {
+    "en": "identify",
+    "vi": "xác định",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 111,
+    "ipa": "aɪdˈɛntᵻfˌaɪ"
+  },
+  {
+    "en": "discover",
+    "vi": "khám phá",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 112,
+    "ipa": "dɪskˈʌvɚ"
+  },
+  {
+    "en": "develop",
+    "vi": "phát triển",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 113,
+    "ipa": "dɪvˈɛləp"
+  },
+  {
+    "en": "support",
+    "vi": "hỗ trợ",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 114,
+    "ipa": "səpˈoːɹt"
+  },
+  {
+    "en": "communicate",
+    "vi": "giao tiếp",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 115,
+    "ipa": "kəmjˈuːnᵻkˌeɪt"
+  },
+  {
+    "en": "cooperate",
+    "vi": "hợp tác",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 116,
+    "ipa": "koʊˈɑːpɚɹˌeɪt"
+  },
+  {
+    "en": "competition",
+    "vi": "cuộc thi",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 117,
+    "ipa": "kˌɑːmpətˈɪʃən"
+  },
+  {
+    "en": "strategy",
+    "vi": "chiến lược",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 118,
+    "ipa": "stɹˈæɾədʒi"
+  },
+  {
+    "en": "victory",
+    "vi": "chiến thắng",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 119,
+    "ipa": "vˈɪktɚɹi"
+  },
+  {
+    "en": "progress",
+    "vi": "tiến bộ",
+    "category": "Nâng cao",
+    "pos": "",
+    "id": 120,
+    "ipa": "pɹˈɑːɡɹɛs"
+  },
+  {
+    "en": "bear",
+    "vi": "gấu",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 121,
+    "ipa": "bˈɛɹ"
+  },
+  {
+    "en": "wolf",
+    "vi": "chó sói",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 122,
+    "ipa": "wˈʊlf"
+  },
+  {
+    "en": "fox",
+    "vi": "cáo",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 123,
+    "ipa": "fˈɑːks"
+  },
+  {
+    "en": "deer",
+    "vi": "hươu",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 124,
+    "ipa": "dˈɪɹ"
+  },
+  {
+    "en": "goat",
+    "vi": "dê",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 125,
+    "ipa": "ɡˈoʊt"
+  },
+  {
+    "en": "sheep",
+    "vi": "cừu",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 126,
+    "ipa": "ʃˈiːp"
+  },
+  {
+    "en": "cow",
+    "vi": "bò cái",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 127,
+    "ipa": "kˈaʊ"
+  },
+  {
+    "en": "pig",
+    "vi": "lợn",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 128,
+    "ipa": "pˈɪɡ"
+  },
+  {
+    "en": "mouse",
+    "vi": "chuột nhắt",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 129,
+    "ipa": "mˈaʊs"
+  },
+  {
+    "en": "rat",
+    "vi": "chuột cống",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 130,
+    "ipa": "ɹˈæt"
+  },
+  {
+    "en": "snake",
+    "vi": "rắn",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 131,
+    "ipa": "snˈeɪk"
+  },
+  {
+    "en": "frog",
+    "vi": "ếch",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 132,
+    "ipa": "fɹˈɑːɡ"
+  },
+  {
+    "en": "turtle",
+    "vi": "rùa",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 133,
+    "ipa": "tˈɜːɾəl"
+  },
+  {
+    "en": "crocodile",
+    "vi": "cá sấu",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 134,
+    "ipa": "kɹˈɑːkədˌaɪl"
+  },
+  {
+    "en": "shark",
+    "vi": "cá mập",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 135,
+    "ipa": "ʃˈɑːɹk"
+  },
+  {
+    "en": "whale",
+    "vi": "cá voi",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 136,
+    "ipa": "wˈeɪl"
+  },
+  {
+    "en": "dolphin",
+    "vi": "cá heo",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 137,
+    "ipa": "dˈɑːlfɪn"
+  },
+  {
+    "en": "octopus",
+    "vi": "bạch tuộc",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 138,
+    "ipa": "ˈɑːktəpəs"
+  },
+  {
+    "en": "crab",
+    "vi": "cua",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 139,
+    "ipa": "kɹˈæb"
+  },
+  {
+    "en": "shrimp",
+    "vi": "tôm",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 140,
+    "ipa": "ʃɹˈɪmp"
+  },
+  {
+    "en": "butterfly",
+    "vi": "bướm",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 141,
+    "ipa": "bˈʌɾɚflˌaɪ"
+  },
+  {
+    "en": "bee",
+    "vi": "ong",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 142,
+    "ipa": "bˈiː"
+  },
+  {
+    "en": "ant",
+    "vi": "kiến",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 143,
+    "ipa": "ˈænt"
+  },
+  {
+    "en": "spider",
+    "vi": "nhện",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 144,
+    "ipa": "spˈaɪdɚ"
+  },
+  {
+    "en": "eagle",
+    "vi": "đại bàng",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 145,
+    "ipa": "ˈiːɡəl"
+  },
+  {
+    "en": "owl",
+    "vi": "cú mèo",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 146,
+    "ipa": "ˈaʊl"
+  },
+  {
+    "en": "parrot",
+    "vi": "vẹt",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 147,
+    "ipa": "pˈæɹət"
+  },
+  {
+    "en": "penguin",
+    "vi": "chim cánh cụt",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 148,
+    "ipa": "pˈɛŋɡwɪn"
+  },
+  {
+    "en": "giraffe",
+    "vi": "hươu cao cổ",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 149,
+    "ipa": "dʒɪɹˈæf"
+  },
+  {
+    "en": "zebra",
+    "vi": "ngựa vằn",
+    "category": "Động vật",
+    "pos": "noun",
+    "id": 150,
+    "ipa": "zˈiːbɹə"
+  },
+  {
+    "en": "grape",
+    "vi": "quả nho",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 151,
+    "ipa": "ɡɹˈeɪp"
+  },
+  {
+    "en": "mango",
+    "vi": "quả xoài",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 152,
+    "ipa": "mˈæŋɡoʊ"
+  },
+  {
+    "en": "pineapple",
+    "vi": "quả dứa",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 153,
+    "ipa": "pˈaɪnæpəl"
+  },
+  {
+    "en": "watermelon",
+    "vi": "dưa hấu",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 154,
+    "ipa": "wˈɔːɾɚmˌɛlən"
+  },
+  {
+    "en": "strawberry",
+    "vi": "dâu tây",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 155,
+    "ipa": "stɹˈɔːbɛɹi"
+  },
+  {
+    "en": "peach",
+    "vi": "quả đào",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 156,
+    "ipa": "pˈiːtʃ"
+  },
+  {
+    "en": "pear",
+    "vi": "quả lê",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 157,
+    "ipa": "pˈɛɹ"
+  },
+  {
+    "en": "lemon",
+    "vi": "quả chanh vàng",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 158,
+    "ipa": "lˈɛmən"
+  },
+  {
+    "en": "coconut",
+    "vi": "quả dừa",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 159,
+    "ipa": "kˈoʊkənˌʌt"
+  },
+  {
+    "en": "avocado",
+    "vi": "quả bơ",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 160,
+    "ipa": "ˌævəkˈɑːdoʊ"
+  },
+  {
+    "en": "carrot",
+    "vi": "cà rốt",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 161,
+    "ipa": "kˈæɹət"
+  },
+  {
+    "en": "potato",
+    "vi": "khoai tây",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 162,
+    "ipa": "pətˈeɪɾoʊ"
+  },
+  {
+    "en": "tomato",
+    "vi": "cà chua",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 163,
+    "ipa": "təmˈeɪɾoʊ"
+  },
+  {
+    "en": "onion",
+    "vi": "hành tây",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 164,
+    "ipa": "ˈʌniən"
+  },
+  {
+    "en": "garlic",
+    "vi": "tỏi",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 165,
+    "ipa": "ɡˈɑːɹlɪk"
+  },
+  {
+    "en": "cucumber",
+    "vi": "dưa chuột",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 166,
+    "ipa": "kjˈuːkʌmbɚ"
+  },
+  {
+    "en": "cabbage",
+    "vi": "bắp cải",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 167,
+    "ipa": "kˈæbɪdʒ"
+  },
+  {
+    "en": "corn",
+    "vi": "ngô",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 168,
+    "ipa": "kˈɔːɹn"
+  },
+  {
+    "en": "mushroom",
+    "vi": "nấm",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 169,
+    "ipa": "mˈʌʃɹuːm"
+  },
+  {
+    "en": "cheese",
+    "vi": "phô mai",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 170,
+    "ipa": "tʃˈiːz"
+  },
+  {
+    "en": "butter",
+    "vi": "bơ sữa",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 171,
+    "ipa": "bˈʌɾɚ"
+  },
+  {
+    "en": "sugar",
+    "vi": "đường ăn",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 172,
+    "ipa": "ʃˈʊɡɚ"
+  },
+  {
+    "en": "salt",
+    "vi": "muối",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 173,
+    "ipa": "sˈɑːlt"
+  },
+  {
+    "en": "pepper",
+    "vi": "hạt tiêu",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 174,
+    "ipa": "pˈɛpɚ"
+  },
+  {
+    "en": "noodles",
+    "vi": "mì sợi",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 175,
+    "ipa": "nˈuːdəlz"
+  },
+  {
+    "en": "soup",
+    "vi": "súp",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 176,
+    "ipa": "sˈuːp"
+  },
+  {
+    "en": "salad",
+    "vi": "món rau trộn",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 177,
+    "ipa": "sˈæləd"
+  },
+  {
+    "en": "cake",
+    "vi": "bánh ngọt",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 178,
+    "ipa": "kˈeɪk"
+  },
+  {
+    "en": "cookie",
+    "vi": "bánh quy",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 179,
+    "ipa": "kˈʊki"
+  },
+  {
+    "en": "juice",
+    "vi": "nước ép",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 180,
+    "ipa": "dʒˈuːs"
+  },
+  {
+    "en": "tea",
+    "vi": "trà",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 181,
+    "ipa": "tˈiː"
+  },
+  {
+    "en": "coffee",
+    "vi": "cà phê",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 182,
+    "ipa": "kˈɔfi"
+  },
+  {
+    "en": "beef",
+    "vi": "thịt bò",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 183,
+    "ipa": "bˈiːf"
+  },
+  {
+    "en": "pork",
+    "vi": "thịt lợn",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 184,
+    "ipa": "pˈoːɹk"
+  },
+  {
+    "en": "honey",
+    "vi": "mật ong",
+    "category": "Đồ ăn",
+    "pos": "noun",
+    "id": 185,
+    "ipa": "hˈʌni"
+  },
+  {
+    "en": "notebook",
+    "vi": "vở ghi",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 186,
+    "ipa": "nˈoʊtbʊk"
+  },
+  {
+    "en": "ruler",
+    "vi": "thước kẻ",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 187,
+    "ipa": "ɹˈuːlɚ"
+  },
+  {
+    "en": "eraser",
+    "vi": "cục tẩy",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 188,
+    "ipa": "ɪɹˈeɪsɚ"
+  },
+  {
+    "en": "backpack",
+    "vi": "ba lô",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 189,
+    "ipa": "bˈækpæk"
+  },
+  {
+    "en": "classroom",
+    "vi": "phòng học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 190,
+    "ipa": "klˈæsɹuːm"
+  },
+  {
+    "en": "blackboard",
+    "vi": "bảng đen",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 191,
+    "ipa": "blˈækboːɹd"
+  },
+  {
+    "en": "lesson",
+    "vi": "bài học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 192,
+    "ipa": "lˈɛsən"
+  },
+  {
+    "en": "subject",
+    "vi": "môn học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 193,
+    "ipa": "sˈʌbdʒɛkt"
+  },
+  {
+    "en": "mathematics",
+    "vi": "toán học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 194,
+    "ipa": "mˌæθɪmˈæɾɪks"
+  },
+  {
+    "en": "history",
+    "vi": "lịch sử",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 195,
+    "ipa": "hˈɪstɚɹi"
+  },
+  {
+    "en": "geography",
+    "vi": "địa lý",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 196,
+    "ipa": "dʒɪˈɑːɡɹəfi"
+  },
+  {
+    "en": "science",
+    "vi": "khoa học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 197,
+    "ipa": "sˈaɪəns"
+  },
+  {
+    "en": "literature",
+    "vi": "văn học",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 198,
+    "ipa": "lˈɪɾɚɹətʃɚ"
+  },
+  {
+    "en": "music",
+    "vi": "âm nhạc",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 199,
+    "ipa": "mjˈuːzɪk"
+  },
+  {
+    "en": "art",
+    "vi": "nghệ thuật",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 200,
+    "ipa": "ˈɑːɹt"
+  },
+  {
+    "en": "exam",
+    "vi": "kỳ thi",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 201,
+    "ipa": "ɛɡzˈæm"
+  },
+  {
+    "en": "question",
+    "vi": "câu hỏi",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 202,
+    "ipa": "kwˈɛstʃən"
+  },
+  {
+    "en": "answer",
+    "vi": "câu trả lời",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 203,
+    "ipa": "ˈænsɚ"
+  },
+  {
+    "en": "dictionary",
+    "vi": "từ điển",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 204,
+    "ipa": "dˈɪkʃənˌɛɹi"
+  },
+  {
+    "en": "sentence",
+    "vi": "câu văn",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 205,
+    "ipa": "sˈɛntəns"
+  },
+  {
+    "en": "grammar",
+    "vi": "ngữ pháp",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 206,
+    "ipa": "ɡɹˈæmɚ"
+  },
+  {
+    "en": "vocabulary",
+    "vi": "từ vựng",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 207,
+    "ipa": "voʊkˈæbjʊlˌɛɹi"
+  },
+  {
+    "en": "pronunciation",
+    "vi": "cách phát âm",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 208,
+    "ipa": "pɹənˌʌnsɪˈeɪʃən"
+  },
+  {
+    "en": "paragraph",
+    "vi": "đoạn văn",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 209,
+    "ipa": "pˈæɹəɡɹˌæf"
+  },
+  {
+    "en": "grade",
+    "vi": "điểm số",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 210,
+    "ipa": "ɡɹˈeɪd"
+  },
+  {
+    "en": "practice",
+    "vi": "sự luyện tập",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 211,
+    "ipa": "pɹˈæktɪs"
+  },
+  {
+    "en": "project",
+    "vi": "dự án",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 212,
+    "ipa": "pɹˈɑːdʒɛkt"
+  },
+  {
+    "en": "group",
+    "vi": "nhóm",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 213,
+    "ipa": "ɡɹˈuːp"
+  },
+  {
+    "en": "mistake",
+    "vi": "lỗi sai",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 214,
+    "ipa": "mɪstˈeɪk"
+  },
+  {
+    "en": "example",
+    "vi": "ví dụ",
+    "category": "Trường học",
+    "pos": "noun",
+    "id": 215,
+    "ipa": "ɛɡzˈæmpəl"
+  },
+  {
+    "en": "grandmother",
+    "vi": "bà",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 216,
+    "ipa": "ɡɹˈændmʌðɚ"
+  },
+  {
+    "en": "grandfather",
+    "vi": "ông",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 217,
+    "ipa": "ɡɹˈændfɑːðɚ"
+  },
+  {
+    "en": "uncle",
+    "vi": "chú hoặc bác trai",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 218,
+    "ipa": "ˈʌŋkəl"
+  },
+  {
+    "en": "aunt",
+    "vi": "cô hoặc dì",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 219,
+    "ipa": "ˈænt"
+  },
+  {
+    "en": "cousin",
+    "vi": "anh chị em họ",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 220,
+    "ipa": "kˈʌzən"
+  },
+  {
+    "en": "baby",
+    "vi": "em bé",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 221,
+    "ipa": "bˈeɪbi"
+  },
+  {
+    "en": "parents",
+    "vi": "cha mẹ",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 222,
+    "ipa": "pˈɛɹənts"
+  },
+  {
+    "en": "family",
+    "vi": "gia đình",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 223,
+    "ipa": "fˈæmɪli"
+  },
+  {
+    "en": "bedroom",
+    "vi": "phòng ngủ",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 224,
+    "ipa": "bˈɛdɹuːm"
+  },
+  {
+    "en": "bathroom",
+    "vi": "phòng tắm",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 225,
+    "ipa": "bˈæθɹuːm"
+  },
+  {
+    "en": "kitchen",
+    "vi": "nhà bếp",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 226,
+    "ipa": "kˈɪtʃən"
+  },
+  {
+    "en": "living room",
+    "vi": "phòng khách",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 227,
+    "ipa": "lˈɪvɪŋ ɹˈuːm"
+  },
+  {
+    "en": "roof",
+    "vi": "mái nhà",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 228,
+    "ipa": "ɹˈuːf"
+  },
+  {
+    "en": "floor",
+    "vi": "sàn nhà",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 229,
+    "ipa": "flˈoːɹ"
+  },
+  {
+    "en": "wall",
+    "vi": "bức tường",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 230,
+    "ipa": "wˈɔːl"
+  },
+  {
+    "en": "ceiling",
+    "vi": "trần nhà",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 231,
+    "ipa": "sˈiːlɪŋ"
+  },
+  {
+    "en": "stairs",
+    "vi": "cầu thang",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 232,
+    "ipa": "stˈɛɹz"
+  },
+  {
+    "en": "bed",
+    "vi": "giường",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 233,
+    "ipa": "bˈɛd"
+  },
+  {
+    "en": "pillow",
+    "vi": "gối",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 234,
+    "ipa": "pˈɪloʊ"
+  },
+  {
+    "en": "blanket",
+    "vi": "chăn",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 235,
+    "ipa": "blˈæŋkɪt"
+  },
+  {
+    "en": "mirror",
+    "vi": "gương",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 236,
+    "ipa": "mˈɪɹɚ"
+  },
+  {
+    "en": "lamp",
+    "vi": "đèn bàn",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 237,
+    "ipa": "lˈæmp"
+  },
+  {
+    "en": "clock",
+    "vi": "đồng hồ treo tường",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 238,
+    "ipa": "klˈɑːk"
+  },
+  {
+    "en": "sofa",
+    "vi": "ghế sô pha",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 239,
+    "ipa": "sˈoʊfə"
+  },
+  {
+    "en": "shelf",
+    "vi": "kệ",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 240,
+    "ipa": "ʃˈɛlf"
+  },
+  {
+    "en": "refrigerator",
+    "vi": "tủ lạnh",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 241,
+    "ipa": "ɹɪfɹˈɪdʒɚɹˌeɪɾɚ"
+  },
+  {
+    "en": "washing machine",
+    "vi": "máy giặt",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 242,
+    "ipa": "wˈɑːʃɪŋ məʃˈiːn"
+  },
+  {
+    "en": "cup",
+    "vi": "cốc",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 243,
+    "ipa": "kˈʌp"
+  },
+  {
+    "en": "plate",
+    "vi": "đĩa",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 244,
+    "ipa": "plˈeɪt"
+  },
+  {
+    "en": "spoon",
+    "vi": "thìa",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 245,
+    "ipa": "spˈuːn"
+  },
+  {
+    "en": "fork",
+    "vi": "dĩa",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 246,
+    "ipa": "fˈɔːɹk"
+  },
+  {
+    "en": "knife",
+    "vi": "dao",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 247,
+    "ipa": "nˈaɪf"
+  },
+  {
+    "en": "bowl",
+    "vi": "bát",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 248,
+    "ipa": "bˈoʊl"
+  },
+  {
+    "en": "towel",
+    "vi": "khăn tắm",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 249,
+    "ipa": "tˈaʊəl"
+  },
+  {
+    "en": "soap",
+    "vi": "xà phòng",
+    "category": "Gia đình và nhà",
+    "pos": "noun",
+    "id": 250,
+    "ipa": "sˈoʊp"
+  },
+  {
+    "en": "head",
+    "vi": "đầu",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 251,
+    "ipa": "hˈɛd"
+  },
+  {
+    "en": "hair",
+    "vi": "tóc",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 252,
+    "ipa": "hˈɛɹ"
+  },
+  {
+    "en": "eye",
+    "vi": "mắt",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 253,
+    "ipa": "ˈaɪ"
+  },
+  {
+    "en": "ear",
+    "vi": "tai",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 254,
+    "ipa": "ˈɪɹ"
+  },
+  {
+    "en": "nose",
+    "vi": "mũi",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 255,
+    "ipa": "nˈoʊz"
+  },
+  {
+    "en": "mouth",
+    "vi": "miệng",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 256,
+    "ipa": "mˈaʊθ"
+  },
+  {
+    "en": "tooth",
+    "vi": "răng",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 257,
+    "ipa": "tˈuːθ"
+  },
+  {
+    "en": "tongue",
+    "vi": "lưỡi",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 258,
+    "ipa": "tˈʌŋ"
+  },
+  {
+    "en": "neck",
+    "vi": "cổ",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 259,
+    "ipa": "nˈɛk"
+  },
+  {
+    "en": "shoulder",
+    "vi": "vai",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 260,
+    "ipa": "ʃˈoʊldɚ"
+  },
+  {
+    "en": "arm",
+    "vi": "cánh tay",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 261,
+    "ipa": "ˈɑːɹm"
+  },
+  {
+    "en": "elbow",
+    "vi": "khuỷu tay",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 262,
+    "ipa": "ˈɛlboʊ"
+  },
+  {
+    "en": "hand",
+    "vi": "bàn tay",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 263,
+    "ipa": "hˈænd"
+  },
+  {
+    "en": "finger",
+    "vi": "ngón tay",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 264,
+    "ipa": "fˈɪŋɡɚ"
+  },
+  {
+    "en": "chest",
+    "vi": "ngực",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 265,
+    "ipa": "tʃˈɛst"
+  },
+  {
+    "en": "back",
+    "vi": "lưng",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 266,
+    "ipa": "bˈæk"
+  },
+  {
+    "en": "stomach",
+    "vi": "dạ dày",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 267,
+    "ipa": "stˈʌmək"
+  },
+  {
+    "en": "leg",
+    "vi": "chân",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 268,
+    "ipa": "lˈɛɡ"
+  },
+  {
+    "en": "knee",
+    "vi": "đầu gối",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 269,
+    "ipa": "nˈiː"
+  },
+  {
+    "en": "foot",
+    "vi": "bàn chân",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 270,
+    "ipa": "fˈʊt"
+  },
+  {
+    "en": "toe",
+    "vi": "ngón chân",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 271,
+    "ipa": "tˈoʊ"
+  },
+  {
+    "en": "skin",
+    "vi": "da",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 272,
+    "ipa": "skˈɪn"
+  },
+  {
+    "en": "bone",
+    "vi": "xương",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 273,
+    "ipa": "bˈoʊn"
+  },
+  {
+    "en": "heart",
+    "vi": "trái tim",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 274,
+    "ipa": "hˈɑːɹt"
+  },
+  {
+    "en": "brain",
+    "vi": "não",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 275,
+    "ipa": "bɹˈeɪn"
+  },
+  {
+    "en": "blood",
+    "vi": "máu",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 276,
+    "ipa": "blˈʌd"
+  },
+  {
+    "en": "lung",
+    "vi": "phổi",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 277,
+    "ipa": "lˈʌŋ"
+  },
+  {
+    "en": "muscle",
+    "vi": "cơ bắp",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 278,
+    "ipa": "mˈʌsəl"
+  },
+  {
+    "en": "fever",
+    "vi": "sốt",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 279,
+    "ipa": "fˈiːvɚ"
+  },
+  {
+    "en": "cough",
+    "vi": "cơn ho",
+    "category": "Cơ thể",
+    "pos": "noun",
+    "id": 280,
+    "ipa": "kˈɔf"
+  },
+  {
+    "en": "sky",
+    "vi": "bầu trời",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 281,
+    "ipa": "skˈaɪ"
+  },
+  {
+    "en": "cloud",
+    "vi": "đám mây",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 282,
+    "ipa": "klˈaʊd"
+  },
+  {
+    "en": "rain",
+    "vi": "mưa",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 283,
+    "ipa": "ɹˈeɪn"
+  },
+  {
+    "en": "snow",
+    "vi": "tuyết",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 284,
+    "ipa": "snˈoʊ"
+  },
+  {
+    "en": "wind",
+    "vi": "gió",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 285,
+    "ipa": "wˈɪnd"
+  },
+  {
+    "en": "storm",
+    "vi": "bão",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 286,
+    "ipa": "stˈoːɹm"
+  },
+  {
+    "en": "thunder",
+    "vi": "sấm",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 287,
+    "ipa": "θˈʌndɚ"
+  },
+  {
+    "en": "lightning",
+    "vi": "tia chớp",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 288,
+    "ipa": "lˈaɪtnɪŋ"
+  },
+  {
+    "en": "rainbow",
+    "vi": "cầu vồng",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 289,
+    "ipa": "ɹˈeɪnboʊ"
+  },
+  {
+    "en": "fog",
+    "vi": "sương mù",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 290,
+    "ipa": "fˈɑːɡ"
+  },
+  {
+    "en": "mountain",
+    "vi": "núi",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 291,
+    "ipa": "mˈaʊntɪn"
+  },
+  {
+    "en": "hill",
+    "vi": "đồi",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 292,
+    "ipa": "hˈɪl"
+  },
+  {
+    "en": "river",
+    "vi": "sông",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 293,
+    "ipa": "ɹˈɪvɚ"
+  },
+  {
+    "en": "lake",
+    "vi": "hồ",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 294,
+    "ipa": "lˈeɪk"
+  },
+  {
+    "en": "sea",
+    "vi": "biển",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 295,
+    "ipa": "sˈiː"
+  },
+  {
+    "en": "ocean",
+    "vi": "đại dương",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 296,
+    "ipa": "ˈoʊʃən"
+  },
+  {
+    "en": "island",
+    "vi": "đảo",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 297,
+    "ipa": "ˈaɪlənd"
+  },
+  {
+    "en": "beach",
+    "vi": "bãi biển",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 298,
+    "ipa": "bˈiːtʃ"
+  },
+  {
+    "en": "forest",
+    "vi": "rừng",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 299,
+    "ipa": "fˈɔːɹɪst"
+  },
+  {
+    "en": "desert",
+    "vi": "sa mạc",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 300,
+    "ipa": "dˈɛsɚt"
+  },
+  {
+    "en": "valley",
+    "vi": "thung lũng",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 301,
+    "ipa": "vˈæli"
+  },
+  {
+    "en": "waterfall",
+    "vi": "thác nước",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 302,
+    "ipa": "wˈɔːɾɚfˌɔːl"
+  },
+  {
+    "en": "tree",
+    "vi": "cây",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 303,
+    "ipa": "tɹˈiː"
+  },
+  {
+    "en": "flower",
+    "vi": "hoa",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 304,
+    "ipa": "flˈaʊɚ"
+  },
+  {
+    "en": "leaf",
+    "vi": "lá cây",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 305,
+    "ipa": "lˈiːf"
+  },
+  {
+    "en": "grass",
+    "vi": "cỏ",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 306,
+    "ipa": "ɡɹˈæs"
+  },
+  {
+    "en": "root",
+    "vi": "rễ cây",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 307,
+    "ipa": "ɹˈuːt"
+  },
+  {
+    "en": "seed",
+    "vi": "hạt giống",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 308,
+    "ipa": "sˈiːd"
+  },
+  {
+    "en": "soil",
+    "vi": "đất trồng",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 309,
+    "ipa": "sˈɔɪl"
+  },
+  {
+    "en": "rock",
+    "vi": "đá tảng",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 310,
+    "ipa": "ɹˈɑːk"
+  },
+  {
+    "en": "sand",
+    "vi": "cát",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 311,
+    "ipa": "sˈænd"
+  },
+  {
+    "en": "earthquake",
+    "vi": "động đất",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 312,
+    "ipa": "ˈɜːθkweɪk"
+  },
+  {
+    "en": "flood",
+    "vi": "lũ lụt",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 313,
+    "ipa": "flˈʌd"
+  },
+  {
+    "en": "drought",
+    "vi": "hạn hán",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 314,
+    "ipa": "dɹˈaʊt"
+  },
+  {
+    "en": "season",
+    "vi": "mùa",
+    "category": "Thiên nhiên",
+    "pos": "noun",
+    "id": 315,
+    "ipa": "sˈiːzən"
+  },
+  {
+    "en": "run",
+    "vi": "chạy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 316,
+    "ipa": "ɹˈʌn"
+  },
+  {
+    "en": "walk",
+    "vi": "đi bộ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 317,
+    "ipa": "wˈɔːk"
+  },
+  {
+    "en": "jump",
+    "vi": "nhảy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 318,
+    "ipa": "dʒˈʌmp"
+  },
+  {
+    "en": "sit",
+    "vi": "ngồi",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 319,
+    "ipa": "sˈɪt"
+  },
+  {
+    "en": "stand",
+    "vi": "đứng",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 320,
+    "ipa": "stˈænd"
+  },
+  {
+    "en": "eat",
+    "vi": "ăn",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 321,
+    "ipa": "ˈiːt"
+  },
+  {
+    "en": "drink",
+    "vi": "uống",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 322,
+    "ipa": "dɹˈɪŋk"
+  },
+  {
+    "en": "read",
+    "vi": "đọc (thì hiện tại)",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 323,
+    "ipa": "ɹˈiːd"
+  },
+  {
+    "en": "write",
+    "vi": "viết",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 324,
+    "ipa": "ɹˈaɪt"
+  },
+  {
+    "en": "listen",
+    "vi": "lắng nghe",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 325,
+    "ipa": "lˈɪsən"
+  },
+  {
+    "en": "speak",
+    "vi": "nói",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 326,
+    "ipa": "spˈiːk"
+  },
+  {
+    "en": "look",
+    "vi": "nhìn",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 327,
+    "ipa": "lˈʊk"
+  },
+  {
+    "en": "see",
+    "vi": "trông thấy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 328,
+    "ipa": "sˈiː"
+  },
+  {
+    "en": "hear",
+    "vi": "nghe thấy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 329,
+    "ipa": "hˈɪɹ"
+  },
+  {
+    "en": "open",
+    "vi": "mở",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 330,
+    "ipa": "ˈoʊpən"
+  },
+  {
+    "en": "close",
+    "vi": "đóng",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 331,
+    "ipa": "klˈoʊs"
+  },
+  {
+    "en": "buy",
+    "vi": "mua",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 332,
+    "ipa": "bˈaɪ"
+  },
+  {
+    "en": "sell",
+    "vi": "bán",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 333,
+    "ipa": "sˈɛl"
+  },
+  {
+    "en": "pay",
+    "vi": "trả tiền",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 334,
+    "ipa": "pˈeɪ"
+  },
+  {
+    "en": "bring",
+    "vi": "mang đến",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 335,
+    "ipa": "bɹˈɪŋ"
+  },
+  {
+    "en": "take",
+    "vi": "lấy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 336,
+    "ipa": "tˈeɪk"
+  },
+  {
+    "en": "give",
+    "vi": "cho",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 337,
+    "ipa": "ɡˈɪv"
+  },
+  {
+    "en": "receive",
+    "vi": "nhận",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 338,
+    "ipa": "ɹɪsˈiːv"
+  },
+  {
+    "en": "send",
+    "vi": "gửi",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 339,
+    "ipa": "sˈɛnd"
+  },
+  {
+    "en": "find",
+    "vi": "tìm thấy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 340,
+    "ipa": "fˈaɪnd"
+  },
+  {
+    "en": "lose",
+    "vi": "đánh mất",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 341,
+    "ipa": "lˈuːz"
+  },
+  {
+    "en": "remember",
+    "vi": "nhớ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 342,
+    "ipa": "ɹɪmˈɛmbɚ"
+  },
+  {
+    "en": "forget",
+    "vi": "quên",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 343,
+    "ipa": "fɚɡˈɛt"
+  },
+  {
+    "en": "learn",
+    "vi": "học",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 344,
+    "ipa": "lˈɜːn"
+  },
+  {
+    "en": "teach",
+    "vi": "dạy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 345,
+    "ipa": "tˈiːtʃ"
+  },
+  {
+    "en": "begin",
+    "vi": "bắt đầu",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 346,
+    "ipa": "bɪɡˈɪn"
+  },
+  {
+    "en": "finish",
+    "vi": "hoàn thành",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 347,
+    "ipa": "fˈɪnɪʃ"
+  },
+  {
+    "en": "wait",
+    "vi": "chờ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 348,
+    "ipa": "wˈeɪt"
+  },
+  {
+    "en": "help",
+    "vi": "giúp đỡ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 349,
+    "ipa": "hˈɛlp"
+  },
+  {
+    "en": "build",
+    "vi": "xây dựng",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 350,
+    "ipa": "bˈɪld"
+  },
+  {
+    "en": "repair",
+    "vi": "sửa chữa",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 351,
+    "ipa": "ɹɪpˈɛɹ"
+  },
+  {
+    "en": "wash",
+    "vi": "rửa",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 352,
+    "ipa": "wˈɑːʃ"
+  },
+  {
+    "en": "draw",
+    "vi": "vẽ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 353,
+    "ipa": "dɹˈɔː"
+  },
+  {
+    "en": "paint",
+    "vi": "sơn",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 354,
+    "ipa": "pˈeɪnt"
+  },
+  {
+    "en": "sing",
+    "vi": "hát",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 355,
+    "ipa": "sˈɪŋ"
+  },
+  {
+    "en": "dance",
+    "vi": "nhảy múa",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 356,
+    "ipa": "dˈæns"
+  },
+  {
+    "en": "drive",
+    "vi": "lái xe",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 357,
+    "ipa": "dɹˈaɪv"
+  },
+  {
+    "en": "ride",
+    "vi": "cưỡi hoặc đi xe",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 358,
+    "ipa": "ɹˈaɪd"
+  },
+  {
+    "en": "fly",
+    "vi": "bay",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 359,
+    "ipa": "flˈaɪ"
+  },
+  {
+    "en": "climb",
+    "vi": "leo",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 360,
+    "ipa": "klˈaɪm"
+  },
+  {
+    "en": "carry",
+    "vi": "mang vác",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 361,
+    "ipa": "kˈæɹi"
+  },
+  {
+    "en": "push",
+    "vi": "đẩy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 362,
+    "ipa": "pˈʊʃ"
+  },
+  {
+    "en": "pull",
+    "vi": "kéo",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 363,
+    "ipa": "pˈʊl"
+  },
+  {
+    "en": "throw",
+    "vi": "ném",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 364,
+    "ipa": "θɹˈoʊ"
+  },
+  {
+    "en": "catch",
+    "vi": "bắt lấy",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 365,
+    "ipa": "kˈætʃ"
+  },
+  {
+    "en": "choose",
+    "vi": "lựa chọn",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 366,
+    "ipa": "tʃˈuːz"
+  },
+  {
+    "en": "change",
+    "vi": "thay đổi",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 367,
+    "ipa": "tʃˈeɪndʒ"
+  },
+  {
+    "en": "grow",
+    "vi": "phát triển lớn lên",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 368,
+    "ipa": "ɡɹˈoʊ"
+  },
+  {
+    "en": "plant",
+    "vi": "trồng cây",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 369,
+    "ipa": "plˈænt"
+  },
+  {
+    "en": "cut",
+    "vi": "cắt",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 370,
+    "ipa": "kˈʌt"
+  },
+  {
+    "en": "break",
+    "vi": "làm vỡ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 371,
+    "ipa": "bɹˈeɪk"
+  },
+  {
+    "en": "move",
+    "vi": "di chuyển",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 372,
+    "ipa": "mˈuːv"
+  },
+  {
+    "en": "stop",
+    "vi": "dừng lại",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 373,
+    "ipa": "stˈɑːp"
+  },
+  {
+    "en": "visit",
+    "vi": "thăm",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 374,
+    "ipa": "vˈɪzɪt"
+  },
+  {
+    "en": "meet",
+    "vi": "gặp gỡ",
+    "category": "Động từ",
+    "pos": "verb",
+    "id": 375,
+    "ipa": "mˈiːt"
+  },
+  {
+    "en": "big",
+    "vi": "to",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 376,
+    "ipa": "bˈɪɡ"
+  },
+  {
+    "en": "small",
+    "vi": "nhỏ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 377,
+    "ipa": "smˈɔːl"
+  },
+  {
+    "en": "long",
+    "vi": "dài",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 378,
+    "ipa": "lˈɑːŋ"
+  },
+  {
+    "en": "short",
+    "vi": "ngắn",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 379,
+    "ipa": "ʃˈɔːɹt"
+  },
+  {
+    "en": "tall",
+    "vi": "cao",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 380,
+    "ipa": "tˈɔːl"
+  },
+  {
+    "en": "low",
+    "vi": "thấp",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 381,
+    "ipa": "lˈoʊ"
+  },
+  {
+    "en": "wide",
+    "vi": "rộng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 382,
+    "ipa": "wˈaɪd"
+  },
+  {
+    "en": "narrow",
+    "vi": "hẹp",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 383,
+    "ipa": "nˈæɹoʊ"
+  },
+  {
+    "en": "heavy",
+    "vi": "nặng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 384,
+    "ipa": "hˈɛvi"
+  },
+  {
+    "en": "light",
+    "vi": "nhẹ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 385,
+    "ipa": "lˈaɪt"
+  },
+  {
+    "en": "fast",
+    "vi": "nhanh",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 386,
+    "ipa": "fˈæst"
+  },
+  {
+    "en": "slow",
+    "vi": "chậm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 387,
+    "ipa": "slˈoʊ"
+  },
+  {
+    "en": "hot",
+    "vi": "nóng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 388,
+    "ipa": "hˈɑːt"
+  },
+  {
+    "en": "cold",
+    "vi": "lạnh",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 389,
+    "ipa": "kˈoʊld"
+  },
+  {
+    "en": "warm",
+    "vi": "ấm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 390,
+    "ipa": "wˈɔːɹm"
+  },
+  {
+    "en": "cool",
+    "vi": "mát",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 391,
+    "ipa": "kˈuːl"
+  },
+  {
+    "en": "wet",
+    "vi": "ướt",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 392,
+    "ipa": "wˈɛt"
+  },
+  {
+    "en": "dry",
+    "vi": "khô",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 393,
+    "ipa": "dɹˈaɪ"
+  },
+  {
+    "en": "new",
+    "vi": "mới",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 394,
+    "ipa": "nˈuː"
+  },
+  {
+    "en": "old",
+    "vi": "cũ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 395,
+    "ipa": "ˈoʊld"
+  },
+  {
+    "en": "young",
+    "vi": "trẻ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 396,
+    "ipa": "jˈʌŋ"
+  },
+  {
+    "en": "beautiful",
+    "vi": "đẹp",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 397,
+    "ipa": "bjˈuːɾɪfəl"
+  },
+  {
+    "en": "ugly",
+    "vi": "xấu xí",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 398,
+    "ipa": "ˈʌɡli"
+  },
+  {
+    "en": "easy",
+    "vi": "dễ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 399,
+    "ipa": "ˈiːzi"
+  },
+  {
+    "en": "difficult",
+    "vi": "khó",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 400,
+    "ipa": "dˈɪfɪkəlt"
+  },
+  {
+    "en": "strong",
+    "vi": "mạnh mẽ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 401,
+    "ipa": "stɹˈɔŋ"
+  },
+  {
+    "en": "weak",
+    "vi": "yếu",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 402,
+    "ipa": "wˈiːk"
+  },
+  {
+    "en": "rich",
+    "vi": "giàu",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 403,
+    "ipa": "ɹˈɪtʃ"
+  },
+  {
+    "en": "poor",
+    "vi": "nghèo",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 404,
+    "ipa": "pˈʊɹ"
+  },
+  {
+    "en": "cheap",
+    "vi": "rẻ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 405,
+    "ipa": "tʃˈiːp"
+  },
+  {
+    "en": "expensive",
+    "vi": "đắt",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 406,
+    "ipa": "ɛkspˈɛnsɪv"
+  },
+  {
+    "en": "kind",
+    "vi": "tử tế",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 407,
+    "ipa": "kˈaɪnd"
+  },
+  {
+    "en": "brave",
+    "vi": "dũng cảm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 408,
+    "ipa": "bɹˈeɪv"
+  },
+  {
+    "en": "careful",
+    "vi": "cẩn thận",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 409,
+    "ipa": "kˈɛɹfəl"
+  },
+  {
+    "en": "polite",
+    "vi": "lịch sự",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 410,
+    "ipa": "pəlˈaɪt"
+  },
+  {
+    "en": "rude",
+    "vi": "thô lỗ",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 411,
+    "ipa": "ɹˈuːd"
+  },
+  {
+    "en": "clever",
+    "vi": "thông minh",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 412,
+    "ipa": "klˈɛvɚ"
+  },
+  {
+    "en": "lazy",
+    "vi": "lười biếng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 413,
+    "ipa": "lˈeɪzi"
+  },
+  {
+    "en": "busy",
+    "vi": "bận rộn",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 414,
+    "ipa": "bˈɪzi"
+  },
+  {
+    "en": "free",
+    "vi": "rảnh rỗi",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 415,
+    "ipa": "fɹˈiː"
+  },
+  {
+    "en": "safe",
+    "vi": "an toàn",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 416,
+    "ipa": "sˈeɪf"
+  },
+  {
+    "en": "dangerous",
+    "vi": "nguy hiểm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 417,
+    "ipa": "dˈeɪndʒɚɹəs"
+  },
+  {
+    "en": "healthy",
+    "vi": "khỏe mạnh",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 418,
+    "ipa": "hˈɛlθi"
+  },
+  {
+    "en": "sick",
+    "vi": "ốm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 419,
+    "ipa": "sˈɪk"
+  },
+  {
+    "en": "soft",
+    "vi": "mềm",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 420,
+    "ipa": "sˈɔft"
+  },
+  {
+    "en": "hard",
+    "vi": "cứng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 421,
+    "ipa": "hˈɑːɹd"
+  },
+  {
+    "en": "smooth",
+    "vi": "nhẵn",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 422,
+    "ipa": "smˈuːð"
+  },
+  {
+    "en": "rough",
+    "vi": "thô ráp",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 423,
+    "ipa": "ɹˈʌf"
+  },
+  {
+    "en": "sweet",
+    "vi": "ngọt",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 424,
+    "ipa": "swˈiːt"
+  },
+  {
+    "en": "sour",
+    "vi": "chua",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 425,
+    "ipa": "sˈaɪʊɹ"
+  },
+  {
+    "en": "bitter",
+    "vi": "đắng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 426,
+    "ipa": "bˈɪɾɚ"
+  },
+  {
+    "en": "salty",
+    "vi": "mặn",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 427,
+    "ipa": "sˈɑːlti"
+  },
+  {
+    "en": "spicy",
+    "vi": "cay",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 428,
+    "ipa": "spˈaɪsi"
+  },
+  {
+    "en": "fresh",
+    "vi": "tươi",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 429,
+    "ipa": "fɹˈɛʃ"
+  },
+  {
+    "en": "empty",
+    "vi": "trống rỗng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 430,
+    "ipa": "ˈɛmpti"
+  },
+  {
+    "en": "full",
+    "vi": "đầy",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 431,
+    "ipa": "fˈʊl"
+  },
+  {
+    "en": "deep",
+    "vi": "sâu",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 432,
+    "ipa": "dˈiːp"
+  },
+  {
+    "en": "shallow",
+    "vi": "nông",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 433,
+    "ipa": "ʃˈæloʊ"
+  },
+  {
+    "en": "bright",
+    "vi": "sáng",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 434,
+    "ipa": "bɹˈaɪt"
+  },
+  {
+    "en": "dark",
+    "vi": "tối",
+    "category": "Tính từ",
+    "pos": "adj",
+    "id": 435,
+    "ipa": "dˈɑːɹk"
+  },
+  {
+    "en": "car",
+    "vi": "ô tô",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 436,
+    "ipa": "kˈɑːɹ"
+  },
+  {
+    "en": "bus",
+    "vi": "xe buýt",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 437,
+    "ipa": "bˈʌs"
+  },
+  {
+    "en": "bicycle",
+    "vi": "xe đạp",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 438,
+    "ipa": "bˈaɪsɪkəl"
+  },
+  {
+    "en": "motorcycle",
+    "vi": "xe máy",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 439,
+    "ipa": "mˈoʊɾɚsˌaɪkəl"
+  },
+  {
+    "en": "train",
+    "vi": "tàu hỏa",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 440,
+    "ipa": "tɹˈeɪn"
+  },
+  {
+    "en": "airplane",
+    "vi": "máy bay",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 441,
+    "ipa": "ˈɛɹpleɪn"
+  },
+  {
+    "en": "boat",
+    "vi": "thuyền",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 442,
+    "ipa": "bˈoʊt"
+  },
+  {
+    "en": "ship",
+    "vi": "tàu thủy",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 443,
+    "ipa": "ʃˈɪp"
+  },
+  {
+    "en": "truck",
+    "vi": "xe tải",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 444,
+    "ipa": "tɹˈʌk"
+  },
+  {
+    "en": "taxi",
+    "vi": "xe tắc xi",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 445,
+    "ipa": "tˈæksi"
+  },
+  {
+    "en": "subway",
+    "vi": "tàu điện ngầm",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 446,
+    "ipa": "sˈʌbweɪ"
+  },
+  {
+    "en": "helicopter",
+    "vi": "trực thăng",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 447,
+    "ipa": "hˈɛlɪkˌɑːptɚ"
+  },
+  {
+    "en": "ticket",
+    "vi": "vé",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 448,
+    "ipa": "tˈɪkɪt"
+  },
+  {
+    "en": "passport",
+    "vi": "hộ chiếu",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 449,
+    "ipa": "pˈæspoːɹt"
+  },
+  {
+    "en": "luggage",
+    "vi": "hành lý",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 450,
+    "ipa": "lˈʌɡɪdʒ"
+  },
+  {
+    "en": "map",
+    "vi": "bản đồ",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 451,
+    "ipa": "mˈæp"
+  },
+  {
+    "en": "road",
+    "vi": "đường giao thông",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 452,
+    "ipa": "ɹˈoʊd"
+  },
+  {
+    "en": "traffic",
+    "vi": "giao thông",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 453,
+    "ipa": "tɹˈæfɪk"
+  },
+  {
+    "en": "crosswalk",
+    "vi": "vạch sang đường",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 454,
+    "ipa": "kɹˈɔswɔːk"
+  },
+  {
+    "en": "intersection",
+    "vi": "ngã tư",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 455,
+    "ipa": "ˌɪntɚsˈɛkʃən"
+  },
+  {
+    "en": "helmet",
+    "vi": "mũ bảo hiểm",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 456,
+    "ipa": "hˈɛlmɪt"
+  },
+  {
+    "en": "wheel",
+    "vi": "bánh xe",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 457,
+    "ipa": "wˈiːl"
+  },
+  {
+    "en": "engine",
+    "vi": "động cơ",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 458,
+    "ipa": "ˈɛndʒɪn"
+  },
+  {
+    "en": "driver",
+    "vi": "tài xế",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 459,
+    "ipa": "dɹˈaɪvɚ"
+  },
+  {
+    "en": "passenger",
+    "vi": "hành khách",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 460,
+    "ipa": "pˈæsɪndʒɚ"
+  },
+  {
+    "en": "journey",
+    "vi": "chuyến đi",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 461,
+    "ipa": "dʒˈɜːni"
+  },
+  {
+    "en": "destination",
+    "vi": "điểm đến",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 462,
+    "ipa": "dˌɛstɪnˈeɪʃən"
+  },
+  {
+    "en": "departure",
+    "vi": "sự khởi hành",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 463,
+    "ipa": "dɪpˈɑːɹtʃɚ"
+  },
+  {
+    "en": "arrival",
+    "vi": "sự đến nơi",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 464,
+    "ipa": "ɚɹˈaɪvəl"
+  },
+  {
+    "en": "delay",
+    "vi": "sự chậm trễ",
+    "category": "Giao thông",
+    "pos": "noun",
+    "id": 465,
+    "ipa": "dɪlˈeɪ"
+  },
+  {
+    "en": "doctor",
+    "vi": "bác sĩ",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 466,
+    "ipa": "dˈɑːktɚ"
+  },
+  {
+    "en": "nurse",
+    "vi": "y tá",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 467,
+    "ipa": "nˈɜːs"
+  },
+  {
+    "en": "dentist",
+    "vi": "nha sĩ",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 468,
+    "ipa": "dˈɛntɪst"
+  },
+  {
+    "en": "farmer",
+    "vi": "nông dân",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 469,
+    "ipa": "fˈɑːɹmɚ"
+  },
+  {
+    "en": "fisherman",
+    "vi": "ngư dân",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 470,
+    "ipa": "fˈɪʃɚmən"
+  },
+  {
+    "en": "engineer",
+    "vi": "kỹ sư",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 471,
+    "ipa": "ˌɛndʒɪnˈɪɹ"
+  },
+  {
+    "en": "architect",
+    "vi": "kiến trúc sư",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 472,
+    "ipa": "ˈɑːɹkɪtˌɛkt"
+  },
+  {
+    "en": "programmer",
+    "vi": "lập trình viên",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 473,
+    "ipa": "pɹˈoʊɡɹæmɚ"
+  },
+  {
+    "en": "designer",
+    "vi": "nhà thiết kế",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 474,
+    "ipa": "dɪzˈaɪnɚ"
+  },
+  {
+    "en": "artist",
+    "vi": "nghệ sĩ",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 475,
+    "ipa": "ˈɑːɹɾɪst"
+  },
+  {
+    "en": "actor",
+    "vi": "diễn viên",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 476,
+    "ipa": "ˈæktɚ"
+  },
+  {
+    "en": "singer",
+    "vi": "ca sĩ",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 477,
+    "ipa": "sˈɪŋɚ"
+  },
+  {
+    "en": "chef",
+    "vi": "đầu bếp",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 478,
+    "ipa": "ʃˈɛf"
+  },
+  {
+    "en": "baker",
+    "vi": "thợ làm bánh",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 479,
+    "ipa": "bˈeɪkɚ"
+  },
+  {
+    "en": "carpenter",
+    "vi": "thợ mộc",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 480,
+    "ipa": "kˈɑːɹpəntɚ"
+  },
+  {
+    "en": "electrician",
+    "vi": "thợ điện",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 481,
+    "ipa": "ᵻlɛktɹˈɪʃən"
+  },
+  {
+    "en": "mechanic",
+    "vi": "thợ máy",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 482,
+    "ipa": "mɪkˈænɪk"
+  },
+  {
+    "en": "firefighter",
+    "vi": "lính cứu hỏa",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 483,
+    "ipa": "fˈaɪɚfaɪɾɚ"
+  },
+  {
+    "en": "police officer",
+    "vi": "cảnh sát",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 484,
+    "ipa": "pəlˈiːs ˈɑːfɪsɚ"
+  },
+  {
+    "en": "pilot",
+    "vi": "phi công",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 485,
+    "ipa": "pˈaɪlət"
+  },
+  {
+    "en": "scientist",
+    "vi": "nhà khoa học",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 486,
+    "ipa": "sˈaɪəntɪst"
+  },
+  {
+    "en": "lawyer",
+    "vi": "luật sư",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 487,
+    "ipa": "lˈɔɪɚ"
+  },
+  {
+    "en": "accountant",
+    "vi": "kế toán",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 488,
+    "ipa": "ɐkˈaʊntənt"
+  },
+  {
+    "en": "journalist",
+    "vi": "nhà báo",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 489,
+    "ipa": "dʒˈɜːnəlˌɪst"
+  },
+  {
+    "en": "photographer",
+    "vi": "nhiếp ảnh gia",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 490,
+    "ipa": "fətˈɑːɡɹəfɚ"
+  },
+  {
+    "en": "manager",
+    "vi": "quản lý",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 491,
+    "ipa": "mˈænɪdʒɚ"
+  },
+  {
+    "en": "cashier",
+    "vi": "thu ngân",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 492,
+    "ipa": "kæʃˈɪɹ"
+  },
+  {
+    "en": "tailor",
+    "vi": "thợ may",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 493,
+    "ipa": "tˈeɪlɚ"
+  },
+  {
+    "en": "translator",
+    "vi": "biên dịch viên",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 494,
+    "ipa": "tɹænslˈeɪɾɚ"
+  },
+  {
+    "en": "athlete",
+    "vi": "vận động viên",
+    "category": "Nghề nghiệp",
+    "pos": "noun",
+    "id": 495,
+    "ipa": "ˈæθliːt"
+  },
+  {
+    "en": "computer",
+    "vi": "máy tính",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 496,
+    "ipa": "kəmpjˈuːɾɚ"
+  },
+  {
+    "en": "keyboard",
+    "vi": "bàn phím",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 497,
+    "ipa": "kˈiːboːɹd"
+  },
+  {
+    "en": "screen",
+    "vi": "màn hình",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 498,
+    "ipa": "skɹˈiːn"
+  },
+  {
+    "en": "printer",
+    "vi": "máy in",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 499,
+    "ipa": "pɹˈɪntɚ"
+  },
+  {
+    "en": "camera",
+    "vi": "máy ảnh",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 500,
+    "ipa": "kˈæmɹə"
+  },
+  {
+    "en": "phone",
+    "vi": "điện thoại",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 501,
+    "ipa": "fˈoʊn"
+  },
+  {
+    "en": "battery",
+    "vi": "pin",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 502,
+    "ipa": "bˈæɾɚɹi"
+  },
+  {
+    "en": "charger",
+    "vi": "bộ sạc",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 503,
+    "ipa": "tʃˈɑːɹdʒɚ"
+  },
+  {
+    "en": "internet",
+    "vi": "mạng internet",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 504,
+    "ipa": "ˈɪntɚnˌɛt"
+  },
+  {
+    "en": "website",
+    "vi": "trang web",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 505,
+    "ipa": "wˈɛbsaɪt"
+  },
+  {
+    "en": "application",
+    "vi": "ứng dụng",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 506,
+    "ipa": "ˌæplɪkˈeɪʃən"
+  },
+  {
+    "en": "software",
+    "vi": "phần mềm",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 507,
+    "ipa": "sˈɔftwɛɹ"
+  },
+  {
+    "en": "hardware",
+    "vi": "phần cứng",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 508,
+    "ipa": "hˈɑːɹdwɛɹ"
+  },
+  {
+    "en": "database",
+    "vi": "cơ sở dữ liệu",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 509,
+    "ipa": "dˈeɪɾəbˌeɪs"
+  },
+  {
+    "en": "network",
+    "vi": "mạng lưới",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 510,
+    "ipa": "nˈɛtwɜːk"
+  },
+  {
+    "en": "password",
+    "vi": "mật khẩu",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 511,
+    "ipa": "pˈæswɜːd"
+  },
+  {
+    "en": "account",
+    "vi": "tài khoản",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 512,
+    "ipa": "ɐkˈaʊnt"
+  },
+  {
+    "en": "message",
+    "vi": "tin nhắn",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 513,
+    "ipa": "mˈɛsɪdʒ"
+  },
+  {
+    "en": "file",
+    "vi": "tệp",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 514,
+    "ipa": "fˈaɪl"
+  },
+  {
+    "en": "folder",
+    "vi": "thư mục",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 515,
+    "ipa": "fˈoʊldɚ"
+  },
+  {
+    "en": "download",
+    "vi": "tải xuống",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 516,
+    "ipa": "dˈaʊnloʊd"
+  },
+  {
+    "en": "upload",
+    "vi": "tải lên",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 517,
+    "ipa": "ˈʌploʊd"
+  },
+  {
+    "en": "update",
+    "vi": "cập nhật",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 518,
+    "ipa": "ˈʌpdeɪt"
+  },
+  {
+    "en": "delete",
+    "vi": "xóa",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 519,
+    "ipa": "dɪlˈiːt"
+  },
+  {
+    "en": "search",
+    "vi": "tìm kiếm",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 520,
+    "ipa": "sˈɜːtʃ"
+  },
+  {
+    "en": "connect",
+    "vi": "kết nối",
+    "category": "Công nghệ",
+    "pos": "verb",
+    "id": 521,
+    "ipa": "kənˈɛkt"
+  },
+  {
+    "en": "device",
+    "vi": "thiết bị",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 522,
+    "ipa": "dɪvˈaɪs"
+  },
+  {
+    "en": "robot",
+    "vi": "người máy",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 523,
+    "ipa": "ɹˈoʊbɑːt"
+  },
+  {
+    "en": "sensor",
+    "vi": "cảm biến",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 524,
+    "ipa": "sˈɛnsɚ"
+  },
+  {
+    "en": "signal",
+    "vi": "tín hiệu",
+    "category": "Công nghệ",
+    "pos": "noun",
+    "id": 525,
+    "ipa": "sˈɪɡnəl"
+  },
+  {
+    "en": "adapt",
+    "vi": "thích nghi",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 526,
+    "ipa": "ɐdˈæpt"
+  },
+  {
+    "en": "analyze",
+    "vi": "phân tích",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 527,
+    "ipa": "ˈænɐlˌaɪz"
+  },
+  {
+    "en": "anticipate",
+    "vi": "dự đoán trước",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 528,
+    "ipa": "æntˈɪsᵻpˌeɪt"
+  },
+  {
+    "en": "apply",
+    "vi": "áp dụng",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 529,
+    "ipa": "ɐplˈaɪ"
+  },
+  {
+    "en": "assess",
+    "vi": "đánh giá",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 530,
+    "ipa": "ɐsˈɛs"
+  },
+  {
+    "en": "assume",
+    "vi": "giả định",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 531,
+    "ipa": "ɐsˈuːm"
+  },
+  {
+    "en": "avoid",
+    "vi": "tránh",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 532,
+    "ipa": "ɐvˈɔɪd"
+  },
+  {
+    "en": "benefit",
+    "vi": "lợi ích",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 533,
+    "ipa": "bˈɛnɪfˌɪt"
+  },
+  {
+    "en": "capacity",
+    "vi": "năng lực",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 534,
+    "ipa": "kəpˈæsɪɾi"
+  },
+  {
+    "en": "circumstance",
+    "vi": "hoàn cảnh",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 535,
+    "ipa": "sˈɜːkəmstˌæns"
+  },
+  {
+    "en": "concept",
+    "vi": "khái niệm",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 536,
+    "ipa": "kˈɑːnsɛpt"
+  },
+  {
+    "en": "consequence",
+    "vi": "hệ quả",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 537,
+    "ipa": "kˈɑːnsɪkwəns"
+  },
+  {
+    "en": "contribute",
+    "vi": "đóng góp",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 538,
+    "ipa": "kəntɹˈɪbjuːt"
+  },
+  {
+    "en": "convince",
+    "vi": "thuyết phục",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 539,
+    "ipa": "kənvˈɪns"
+  },
+  {
+    "en": "criteria",
+    "vi": "các tiêu chí",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 540,
+    "ipa": "kɹaɪtˈiəɹɪə"
+  },
+  {
+    "en": "define",
+    "vi": "định nghĩa",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 541,
+    "ipa": "dɪfˈaɪn"
+  },
+  {
+    "en": "demonstrate",
+    "vi": "chứng minh",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 542,
+    "ipa": "dˈɛmənstɹˌeɪt"
+  },
+  {
+    "en": "determine",
+    "vi": "xác định",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 543,
+    "ipa": "dɪtˈɜːmɪn"
+  },
+  {
+    "en": "efficient",
+    "vi": "hiệu quả về nguồn lực",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 544,
+    "ipa": "ɪfˈɪʃənt"
+  },
+  {
+    "en": "essential",
+    "vi": "thiết yếu",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 545,
+    "ipa": "ɪsˈɛnʃəl"
+  },
+  {
+    "en": "evaluate",
+    "vi": "định giá hoặc đánh giá",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 546,
+    "ipa": "ɪvˈæljuːˌeɪt"
+  },
+  {
+    "en": "evidence",
+    "vi": "bằng chứng",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 547,
+    "ipa": "ˈɛvɪdəns"
+  },
+  {
+    "en": "expand",
+    "vi": "mở rộng",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 548,
+    "ipa": "ɛkspˈænd"
+  },
+  {
+    "en": "expectation",
+    "vi": "kỳ vọng",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 549,
+    "ipa": "ɛkspɪktˈeɪʃən"
+  },
+  {
+    "en": "flexible",
+    "vi": "linh hoạt",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 550,
+    "ipa": "flˈɛksɪbəl"
+  },
+  {
+    "en": "function",
+    "vi": "chức năng",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 551,
+    "ipa": "fˈʌŋkʃən"
+  },
+  {
+    "en": "fundamental",
+    "vi": "cơ bản cốt lõi",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 552,
+    "ipa": "fˌʌndəmˈɛntəl"
+  },
+  {
+    "en": "generate",
+    "vi": "tạo ra",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 553,
+    "ipa": "dʒˈɛnɚɹˌeɪt"
+  },
+  {
+    "en": "impact",
+    "vi": "tác động",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 554,
+    "ipa": "ˈɪmpækt"
+  },
+  {
+    "en": "implement",
+    "vi": "triển khai",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 555,
+    "ipa": "ˈɪmplɪmənt"
+  },
+  {
+    "en": "imply",
+    "vi": "ngụ ý",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 556,
+    "ipa": "ɪmplˈaɪ"
+  },
+  {
+    "en": "increase",
+    "vi": "gia tăng",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 557,
+    "ipa": "ˈɪnkɹiːs"
+  },
+  {
+    "en": "indicate",
+    "vi": "chỉ ra",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 558,
+    "ipa": "ˈɪndᵻkˌeɪt"
+  },
+  {
+    "en": "influence",
+    "vi": "ảnh hưởng",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 559,
+    "ipa": "ˈɪnfluːəns"
+  },
+  {
+    "en": "innovation",
+    "vi": "đổi mới sáng tạo",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 560,
+    "ipa": "ˌɪnəvˈeɪʃən"
+  },
+  {
+    "en": "investigate",
+    "vi": "điều tra",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 561,
+    "ipa": "ɪnvˈɛstᵻɡˌeɪt"
+  },
+  {
+    "en": "maintain",
+    "vi": "duy trì",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 562,
+    "ipa": "meɪntˈeɪn"
+  },
+  {
+    "en": "method",
+    "vi": "phương pháp",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 563,
+    "ipa": "mˈɛθəd"
+  },
+  {
+    "en": "objective",
+    "vi": "mục tiêu",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 564,
+    "ipa": "ɑːbdʒˈɛktɪv"
+  },
+  {
+    "en": "obtain",
+    "vi": "thu được",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 565,
+    "ipa": "əbtˈeɪn"
+  },
+  {
+    "en": "participate",
+    "vi": "tham gia",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 566,
+    "ipa": "pɑːɹtˈɪsᵻpˌeɪt"
+  },
+  {
+    "en": "perspective",
+    "vi": "góc nhìn",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 567,
+    "ipa": "pɚspˈɛktɪv"
+  },
+  {
+    "en": "potential",
+    "vi": "tiềm năng",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 568,
+    "ipa": "pətˈɛnʃəl"
+  },
+  {
+    "en": "priority",
+    "vi": "sự ưu tiên",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 569,
+    "ipa": "pɹaɪˈɔːɹɪɾi"
+  },
+  {
+    "en": "process",
+    "vi": "quy trình",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 570,
+    "ipa": "pɹˈɑːsɛs"
+  },
+  {
+    "en": "proportion",
+    "vi": "tỷ lệ",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 571,
+    "ipa": "pɹəpˈoːɹʃən"
+  },
+  {
+    "en": "purpose",
+    "vi": "mục đích",
+    "category": "Nâng cao 2",
+    "pos": "noun",
+    "id": 572,
+    "ipa": "pˈɜːpəs"
+  },
+  {
+    "en": "reduce",
+    "vi": "giảm bớt",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 573,
+    "ipa": "ɹɪdˈuːs"
+  },
+  {
+    "en": "reflect",
+    "vi": "phản ánh",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 574,
+    "ipa": "ɹɪflˈɛkt"
+  },
+  {
+    "en": "require",
+    "vi": "yêu cầu",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 575,
+    "ipa": "ɹɪkwˈaɪɚ"
+  },
+  {
+    "en": "resolve",
+    "vi": "giải quyết",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 576,
+    "ipa": "ɹɪzˈɑːlv"
+  },
+  {
+    "en": "respond",
+    "vi": "phản hồi",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 577,
+    "ipa": "ɹɪspˈɑːnd"
+  },
+  {
+    "en": "restrict",
+    "vi": "hạn chế",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 578,
+    "ipa": "ɹɪstɹˈɪkt"
+  },
+  {
+    "en": "significant",
+    "vi": "đáng kể",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 579,
+    "ipa": "sɪɡnˈɪfɪkənt"
+  },
+  {
+    "en": "specific",
+    "vi": "cụ thể",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 580,
+    "ipa": "spəsˈɪfɪk"
+  },
+  {
+    "en": "sufficient",
+    "vi": "đủ",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 581,
+    "ipa": "səfˈɪʃənt"
+  },
+  {
+    "en": "sustainable",
+    "vi": "bền vững",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 582,
+    "ipa": "səstˈeɪnəbəl"
+  },
+  {
+    "en": "transform",
+    "vi": "biến đổi",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 583,
+    "ipa": "tɹænsfˈɔːɹm"
+  },
+  {
+    "en": "valid",
+    "vi": "hợp lệ",
+    "category": "Nâng cao 2",
+    "pos": "adj",
+    "id": 584,
+    "ipa": "vˈælɪd"
+  },
+  {
+    "en": "vary",
+    "vi": "thay đổi tùy trường hợp",
+    "category": "Nâng cao 2",
+    "pos": "verb",
+    "id": 585,
+    "ipa": "vˈɛɹi"
+  }
+]
