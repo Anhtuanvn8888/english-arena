@@ -1,0 +1,25 @@
+{
+  "name": "word-arena-vn",
+  "version": "1.1.0",
+  "private": true,
+  "description": "\u0110\u1ea5u tr\u01b0\u1eddng t\u1eeb v\u1ef1ng offline",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node --check www/game.js && node --check www/words.js && node tests/smoke.cjs",
+    "android": "node scripts/native.cjs android",
+    "ios": "node scripts/native.cjs ios",
+    "sync": "cap sync"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/assets": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
