@@ -2,4 +2,29 @@
 @media(orientation:landscape) and (max-height:430px){.arena,.solo .arena{height:clamp(72px,22vh,95px)}.hud .name{font-size:12px}.qcard{padding:5px 8px}.answers button{min-height:38px}.match-bottom button{min-height:30px}.match-bottom{margin-top:3px}}
 .hud .name span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hud .name span:last-child{flex-shrink:0}
 
-#dictsearch{width:100%;padding:12px;border-radius:10px;border:1px solid #45617d;color:inherit;background:#142139;font:inherit}.dictrow{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px 0;border-bottom:1px solid #30445d}.dictrow small{grid-column:1/-1;color:#aebed1}.dictrow button{text-align:left;white-space:normal}.speakword{display:block;width:100%;text-align:center;background:transparent!important;border:none!important;cursor:pointer}.answerpair{display:flex;gap:3px;min-width:0}.answerpair>[data-answer]{flex:1;min-width:0;overflow-wrap:anywhere}.answerpair>.speakanswer{flex:0 0 34px;min-width:0!important;padding:2px!important;font-size:13px!important;justify-content:center}.menubar{flex-wrap:wrap}
+.fighter canvas{display:block;width:100%;height:100%;object-fit:contain}
+.fighter-name{position:absolute;bottom:3%;left:0;right:0;text-align:center;font-size:clamp(.55rem,1.5vw,.84rem);font-weight:800;text-shadow:0 2px 5px #000,0 1px 2px #000}
+.arena{background:radial-gradient(ellipse at 50% 38%,#3c4977 0,transparent 58%),linear-gradient(180deg,#101930 0%,#222e56 65%,#11152b 66%,#242a42 100%)}
+.arena::before{content:"";position:absolute;inset:66% -20% -62%;background:repeating-linear-gradient(90deg,#65c1f537 0 1px,transparent 1px 48px),repeating-linear-gradient(0deg,#65c1f537 0 1px,transparent 1px 24px);transform:perspective(120px) rotateX(50deg);transform-origin:top;pointer-events:none;z-index:-1}
+.arena-center{opacity:.35}
+.fighter.attack.left,.fighter.attack.right{animation-duration:.24s}
+.fighter.hit{animation-duration:.22s}
+.bolt{animation-duration:.24s}
+.bolt.ultimate{height:14px;box-shadow:0 0 26px 10px currentColor;background:#fff}
+.answer-row{display:grid;grid-template-columns:minmax(0,1fr) 2.25rem;gap:4px;min-width:0}
+.answers .answer-row button{min-width:0;overflow-wrap:anywhere}
+.answers .answer-row .voice{padding:4px;text-align:center;color:var(--cyan)}
+.word .voice{font:inherit;background:transparent;border:0;padding:0;color:inherit}
+.dict-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(4rem,.45fr);gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.dict-row button{text-align:left;overflow-wrap:anywhere}
+.dict-row small{color:var(--muted)}
+@media(prefers-reduced-motion:reduce){.fighter,.bolt,.battlefx{animation:none!important}}
+
+.dict-entry{padding:12px 0;border-top:1px solid var(--line)}
+.dict-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.dict-head .voice{color:var(--cyan);font-weight:800}
+.dict-entry ul{display:grid;gap:4px;padding-inline-start:20px;margin:8px 0}
+.dict-entry .voice{text-align:left;overflow-wrap:anywhere}
+.dict-entry details,.dict-source,.dict-head small{color:var(--muted)}
+.dict-source{margin-top:22px}
+.dict-source a{color:var(--cyan)}

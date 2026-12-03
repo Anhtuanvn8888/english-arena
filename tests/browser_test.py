@@ -1,16 +1,31 @@
 from playwright.sync_api import sync_playwright
 import subprocess,time,os
 from pathlib import Path
-html=Path("www/index.html").read_text().replace('<link rel="stylesheet" href="style.css">',"<style>"+Path("www/style.css").read_text()+"</style>").replace('<script src="words.js"></script>',"<script>"+Path("www/words.js").read_text()+"</script>").replace('<script src="game.js"></script>',"<script>"+Path("www/game.js").read_text()+"</script>")
+html=Path("CHƠI-THỬ.html").read_text(encoding="utf-8")
 shim="<script>const store=new Map();Object.defineProperty(window,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)}});</script>"
-html=html.replace("<head>","<head>"+shim)
+html=html.replace('<head>','<head>'+shim)
 
 with sync_playwright() as pw:
   b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--no-sandbox'])
   page=b.new_page(viewport={'width':1280,'height':800}); errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
-  page.set_content(html);page.locator('[data-mode=duel]').click();page.locator('#start').click()
+  page.set_content(html)
+  page.locator('#hero1').select_option('jade')
+  assert page.locator('.hero-art .left canvas').get_attribute('data-model')=='jade'
+  assert page.locator('.hero-art .left canvas').evaluate("(c)=>c.getContext('2d').getImageData(175,130,1,1).data[3]")>0
+  page.evaluate("() => { window.heard=[]; ArenaSpeech.speak=async (...args)=>heard.push(args); }")
+  page.locator('#dictionary').click()
+  page.locator('#lookup').fill('cau vong')
+  page.locator('.dict-entry').first.wait_for()
+  rainbow=page.locator('.dict-entry').filter(has=page.get_by_role('button',name='Nghe rainbow',exact=True)).first
+  rainbow.locator('[lang=en]').click();rainbow.get_by_role('button',name='Nghe cầu vồng',exact=True).first.click()
+  assert page.evaluate("heard.map(h=>h.slice(0,2))")==[['rainbow','en-US'],['cầu vồng','vi-VN']]
+  page.locator('#back').click()
+  page.locator('[data-mode=duel]').click();page.locator('#start').click()
+  assert page.locator('#fighter0 canvas').get_attribute('data-model')=='jade'
+  page.locator('#q0 .answer-row .voice').first.click()
+  assert page.locator('#hptext1').inner_text()=='1000'
   def pick(side,correct=True):
-   return page.evaluate('''([i,correct])=>{const el=document.querySelector('#q'+i);const word=el.querySelector('.word').textContent;const dir=el.querySelector('.word').lang;const pair=Object.values(WORD_BANK).flat().find(w=>w[dir]===word);const answer=pair[dir==='en'?'vi':'en'];const buttons=[...el.querySelectorAll('button')];const btn=buttons.find(b=>(b.textContent.slice(1)===answer)===correct);btn.click();return answer}''',[side,correct])
+   return page.evaluate('''([i,correct])=>{const el=document.querySelector('#q'+i);const word=el.querySelector('.word button').dataset.voice;const dir=el.querySelector('.word').lang;const pair=Object.values(WORD_BANK).flat().find(w=>w[dir]===word);const answer=pair[dir==='en'?'vi':'en'];const buttons=[...el.querySelectorAll('[data-answer]')];const btn=buttons.find(b=>(b.textContent.slice(1)===answer)===correct);btn.click();return answer}''',[side,correct])
   pick(0);assert page.locator('#hptext1').inner_text()=='900';page.wait_for_timeout(540);pick(0);page.wait_for_timeout(540);pick(0);assert page.locator('#hptext1').inner_text()=='580';page.wait_for_timeout(540);pick(1,False);assert page.locator('#hptext1').inner_text()=='530';page.wait_for_timeout(1000)
   page.locator('#pause').click();clock=page.locator('#clock').inner_text();page.wait_for_timeout(1200);assert page.locator('#clock').inner_text()==clock;page.locator('#resume').click();
   for i in range(8):

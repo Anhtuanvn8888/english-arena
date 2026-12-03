@@ -120,5 +120,65 @@ cooperate|hợp tác
 competition|cuộc thi
 strategy|chiến lược
 victory|chiến thắng
-progress|tiến bộ`};
+progress|tiến bộ`,
+'Du lịch':`ticket|vé
+passport|hộ chiếu
+luggage|hành lý
+hotel|khách sạn
+reservation|đặt chỗ
+departure|khởi hành
+arrival|đến nơi
+map|bản đồ
+beach|bãi biển
+island|hòn đảo
+museum|bảo tàng
+guide|hướng dẫn viên
+journey|chuyến đi
+platform|sân ga
+ferry|phà
+border|biên giới
+customs|hải quan
+destination|điểm đến
+suitcase|va li
+backpack|ba lô`,
+ 'Thiên nhiên':`cloud|đám mây
+rainbow|cầu vồng
+storm|cơn bão
+thunder|sấm
+lightning|sét
+fog|sương mù
+snow|tuyết
+wind|gió
+forest|rừng
+river|dòng sông
+volcano|núi lửa
+valley|thung lũng
+desert|sa mạc
+ocean|đại dương
+mountain|ngọn núi
+rock|tảng đá
+soil|đất trồng
+seed|hạt giống
+leaf|chiếc lá
+root|rễ cây`,
+ 'Công nghệ':`screen|màn hình
+keyboard|bàn phím
+battery|pin
+charger|bộ sạc
+password|mật khẩu
+software|phần mềm
+network|mạng
+device|thiết bị
+camera|máy ảnh
+speaker|loa
+headphones|tai nghe
+microphone|micrô
+browser|trình duyệt
+file|tệp
+folder|thư mục
+download|tải xuống
+upload|tải lên
+search|tìm kiếm
+backup|bản sao lưu
+storage|bộ nhớ lưu trữ`};
 for (const [category, rows] of Object.entries(rawBank)) window.WORD_BANK[category] = rows.split('\n').map(row=>{const [en,vi]=row.split('|');return {en,vi};});
